@@ -62,7 +62,7 @@ capas <- c("40" = "4 de cada 10 (más chicas)", "50" = "5 de cada 10 (la mayorí
 m <- leaflet(options = leafletOptions(minZoom = 8, zoomSnap = 0.25)) |>
   addProviderTiles(providers$CartoDB.Positron) |>
   addMapPane("areas", 410) |> addMapPane("limites", 420) |>
-  fitBounds(-58.95, -34.93, -58.12, -34.33)
+  fitBounds(-58.97, -35.0, -58.08, -34.25)
 for (u in c("50", "40", "60")) {
   f <- fichas[umbral == as.numeric(u)]
   a <- disolver(paste0("g", u)); a <- a[order(as.integer(a$clave)), ]
