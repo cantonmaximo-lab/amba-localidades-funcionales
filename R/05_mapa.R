@@ -59,10 +59,14 @@ colorear <- function(g) {
 }
 num <- function(x) format(round(x), big.mark = ".", decimal.mark = ",", trim = TRUE)
 capas <- c("40" = "4 de cada 10 (más chicas)", "50" = "5 de cada 10 (la mayoría)", "60" = "6 de cada 10 (más grandes)")
-m <- leaflet(options = leafletOptions(minZoom = 8, zoomSnap = 0.25)) |>
-  addProviderTiles(providers$CartoDB.Positron) |>
+m <- leaflet(options = leafletOptions(minZoom = 8, maxZoom = 18, zoomSnap = 0.25)) |>
+  # Fondo oficial del IGN, sin clave. {-y} es la numeracion TMS.
+  addTiles("https://wms.ign.gob.ar/geoserver/gwc/service/tms/1.0.0/mapabase_gris@EPSG%3A3857@png/{z}/{x}/{-y}.png",
+           attribution = paste("<a href='https://www.ign.gob.ar/AreaServicios/Argenmap/Introduccion' target='_blank'>Instituto Geográfico Nacional</a> |",
+                               "&copy; <a href='https://www.openstreetmap.org/copyright' target='_blank'>OpenStreetMap</a>"),
+           options = tileOptions(minZoom = 3, maxZoom = 18)) |>
   addMapPane("areas", 410) |> addMapPane("limites", 420) |>
-  fitBounds(-58.97, -35.0, -58.08, -34.25)
+  fitBounds(-58.95, -35.03, -58.1, -34.28)
 for (u in c("50", "40", "60")) {
   f <- fichas[umbral == as.numeric(u)]
   a <- disolver(paste0("g", u)); a <- a[order(as.integer(a$clave)), ]
@@ -98,7 +102,7 @@ m <- m |>
     b.querySelectorAll('input')[1].click();
     if (window.innerWidth < 600) { c.classList.add('chico'); t.textContent = 'Capas \\u25BE';
       c.classList.add('plegado'); t.onclick = function() { c.classList.toggle('plegado'); }; }
-    function rot() { el.classList.toggle('lejos', map.getZoom() < 10.25); } map.on('zoomend', rot); rot();
+    function rot() { el.classList.toggle('lejos', map.getZoom() < 9.5); } map.on('zoomend', rot); rot();
     if (window.self !== window.top && L.Browser.touch) map.dragging.disable();
   }")) |>
   htmlwidgets::prependContent(htmltools::tags$style(htmltools::HTML("
