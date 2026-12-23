@@ -1,0 +1,9 @@
+recorte,grupos,parecido_ari,viajes_internos
+Localidades funcionales (50 %),23,1,0.661652349764974
+Partidos y CABA,28,0.761381914767829,0.626373300357209
+Solo viajes al trabajo,18,0.834473931927174,0.679826632110411
+Solo transporte publico,19,0.792862395250796,0.661207289786689
+Minimo de 50 mil viajes,24,0.714528557921871,0.619822899220667
+Minimo de 200 mil viajes,23,1,0.661652349764974
+Comunidades (Leiden),8,0.696302006779161,0.763788882131416
+"Ruido al azar (40 corridas, mediana)",23,0.904075134713472,

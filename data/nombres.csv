@@ -1,0 +1,79 @@
+umbral,centro,nombre
+50,20010205,Ciudad de Buenos Aires
+50,64271301,San Justo – Ramos Mejía – Mataderos
+50,63710301,San Martín – Caseros
+50,64901201,Lomas de Zamora – Adrogué
+50,66581202,Quilmes
+50,62600601,Monte Grande
+50,60281002,Longchamps – Guernica
+50,62740307,Florencio Varela
+50,64340702,Lanús – Avellaneda
+50,60910202,Berazategui
+50,65150314,Malvinas Argentinas – Pacheco
+50,62520502,Ingeniero Maschwitz – Benavídez
+50,62520602,Belén de Escobar
+50,62700104,Ezeiza
+50,67560109,Vicente López – San Isidro oeste
+50,64080301,Hurlingham
+50,65391001,Merlo – Morón – Ituzaingó
+50,67600104,San Miguel
+50,64120403,José C. Paz
+50,66380802,Pilar
+50,64270707,Laferrere – González Catán
+50,65600501,Moreno
+50,67490401,San Fernando – Tigre – San Isidro
+40,20010205,Recoleta – Retiro
+40,20010301,Microcentro y sur de CABA
+40,20080108,Caballito – Flores
+40,20100308,Belgrano – Palermo
+40,20170205,Villa Devoto – Villa Urquiza
+40,64271806,Villa Lugano – Villa Madero
+40,64271301,San Justo
+40,63710301,San Martín
+40,64272410,Ramos Mejía – Caseros
+40,64901201,Lomas de Zamora
+40,66581202,Quilmes
+40,60280401,Adrogué – Burzaco
+40,62600601,Monte Grande
+40,60280801,Guernica
+40,60281002,Longchamps – Glew
+40,62740307,Florencio Varela
+40,60350301,Avellaneda – Lanús este
+40,60910102,Florencio Varela sur
+40,60910202,Berazategui
+40,65150204,Malvinas Argentinas
+40,62520502,Ingeniero Maschwitz – Benavídez
+40,62520602,Belén de Escobar
+40,62700502,Tristán Suárez – Spegazzini
+40,62700104,Ezeiza
+40,67560109,Vicente López – San Isidro oeste
+40,68400405,Tres de Febrero norte
+40,64080301,Hurlingham
+40,65680302,Castelar – Ituzaingó
+40,65391001,Merlo
+40,65600606,San Miguel oeste – Moreno norte
+40,64120403,José C. Paz
+40,66380802,Pilar
+40,67600104,San Miguel
+40,64270114,González Catán
+40,64270707,Laferrere
+40,65680104,Morón – Rafael Castillo
+40,64340201,Lanús oeste
+40,68050705,Pacheco – El Talar
+40,65600501,Moreno oeste
+40,65600201,Moreno este
+40,67490401,San Fernando – Tigre – San Isidro
+60,20010205,Ciudad de Buenos Aires
+60,64271301,San Justo – Ramos Mejía – Mataderos
+60,63710301,San Martín – Caseros
+60,64901201,Lomas – Lanús – Avellaneda – Adrogué
+60,66581202,Quilmes – Varela – Berazategui
+60,62600601,Monte Grande – Ezeiza
+60,60281002,Longchamps – Guernica
+60,65150314,"Norte: Vicente López, San Isidro, Tigre y Malvinas"
+60,62520602,Escobar
+60,67600104,San Miguel – José C. Paz – Hurlingham
+60,65391001,Merlo – Morón – Ituzaingó
+60,66380802,Pilar
+60,64270707,Laferrere – González Catán
+60,65600501,Moreno

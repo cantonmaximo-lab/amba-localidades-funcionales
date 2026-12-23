@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Localidades funcionales del AMBA</title>
+<style>
+ body { font: 17px/1.6 Georgia, serif; color: #222; margin: 0; }
+ main { max-width: 760px; margin: 0 auto; padding: 24px 18px; }
+ h1 { font: 700 30px/1.2 system-ui, sans-serif; margin: 12px 0 6px; } h2 { font: 700 21px/1.3 system-ui, sans-serif; margin-top: 30px; }
+ .meta { font: 14px/1.5 system-ui, sans-serif; color: #666; } a { color: #005a8d; }
+ .ancho { max-width: 1100px; margin: 0 auto; padding: 0 18px; }
+ iframe { width: 100%; height: 78vh; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+</style></head><body>
+<main>
+<p class="meta">Proyecto de portfolio · datos públicos · R + Leaflet</p>
+<h1>Localidades funcionales del AMBA</h1>
+<p>¿Cómo sería el mapa del Área Metropolitana de Buenos Aires si las localidades se definieran por los traslados diarios y no por los límites municipales? Acá, una localidad es un conjunto de zonas vecinas donde la mayoría de los viajes empieza y termina adentro.</p>
+</main>
+<div class="ancho"><iframe src="mapa.html" title="Mapa interactivo de localidades funcionales"></iframe>
+<p class="meta">Tocá una localidad para ver su ficha. La línea punteada marca los límites de partidos y de la Ciudad. <a href="mapa.html">Abrir el mapa en pantalla completa</a>.</p></div>
+<main>
+<h2>Lo que muestran los viajes</h2>
+<p><b>Salen 23 localidades.</b> En promedio, el 66 % de los viajes queda adentro. Con un criterio más laxo o más exigente cambian de tamaño: se puede probar en el mapa.</p>
+<p><b>La General Paz no separa a todos.</b> Mataderos, Liniers y Villa Lugano quedan en la misma localidad que San Justo y Ramos Mejía, no con el resto de la Ciudad.</p>
+<p><b>La Matanza se divide en dos:</b> San Justo y alrededores por un lado, Laferrere y González Catán por el otro.</p>
+<p><b>10 de las 28 jurisdicciones están repartidas</b> entre localidades, sin que ninguna reúna el 80 % de sus viajes. Las más divididas son Escobar, Morón, Tres de Febrero y Tigre.</p>
+<h2>Hasta dónde llega</h2>
+<p>Los datos son una estimación de viajes a partir de celulares en días laborables de octubre y noviembre de 2019. Coinciden bien con la encuesta de movilidad de 2018 en los flujos entre partidos (r = 0,97), pero cuentan pocos viajes de menos de 1 km. No cubren La Plata, Luján ni General Rodríguez, entre otros.</p>
+<p>Algunos bordes son más firmes que otros: la capa "Bordes difusos" marca las zonas que cambian de grupo cuando los datos se alteran un poco. Y función no es identidad: el mapa muestra por dónde se mueve la gente, no a qué lugar siente que pertenece.</p>
+<p class="meta">Método, chequeos, datos y código en el <a href="https://github.com/cantonmaximo-lab/amba-localidades-funcionales">repositorio</a>.</p>
+</main></body></html>

@@ -1,0 +1,79 @@
+umbral,id,nombre,centro,zonas,viajes_diarios,autocontencion,partidos,intercambio,borde_firme
+40,1,Recoleta – Retiro,20010205,57,1610729,0.437,CABA 100 %,"Microcentro y sur de CABA (28 %), Belgrano – Palermo (19 %), Caballito – Flores (17 %)",
+40,2,Microcentro y sur de CABA,20010301,116,3253175,0.44,CABA 100 %,"Caballito – Flores (21 %), Recoleta – Retiro (14 %), Belgrano – Palermo (9 %)",
+40,3,Caballito – Flores,20080108,134,2786812,0.488,CABA 100 %,"Microcentro y sur de CABA (27 %), Belgrano – Palermo (11 %), Recoleta – Retiro (11 %)",
+40,4,Belgrano – Palermo,20100308,109,1989566,0.466,"CABA 97 %, Vicente López 3 %","Recoleta – Retiro (16 %), Microcentro y sur de CABA (15 %), Caballito – Flores (15 %)",
+40,5,Villa Devoto – Villa Urquiza,20170205,77,1178713,0.437,CABA 96 %,"Caballito – Flores (20 %), Belgrano – Palermo (17 %), Ramos Mejía – Caseros (12 %)",
+40,6,Villa Lugano – Villa Madero,64271806,40,1030788,0.416,"CABA 64 %, La Matanza 36 %","San Justo (24 %), Caballito – Flores (19 %), Microcentro y sur de CABA (11 %)",
+40,7,San Justo,64271301,83,2323781,0.542,"La Matanza 87 %, CABA 13 %","Ramos Mejía – Caseros (17 %), Villa Lugano – Villa Madero (14 %), Laferrere (13 %)",
+40,8,San Martín,63710301,63,1165493,0.577,"San Martín 93 %, Vicente López 5 %","Vicente López – San Isidro oeste (24 %), Tres de Febrero norte (15 %), Villa Devoto – Villa Urquiza (12 %)",
+40,9,Ramos Mejía – Caseros,64272410,69,1620663,0.479,"Tres de Febrero 36 %, La Matanza 31 %, Morón 25 %, CABA 9 %","San Justo (22 %), Villa Devoto – Villa Urquiza (9 %), Morón – Rafael Castillo (8 %)",
+40,10,Lomas de Zamora,64901201,81,2058161,0.572,"Lomas de Zamora 79 %, Almirante Brown 9 %, Lanús 8 %","Adrogué – Burzaco (15 %), Avellaneda – Lanús este (13 %), Monte Grande (11 %)",
+40,11,Quilmes,66581202,91,1909563,0.6,"Quilmes 80 %, Almirante Brown 7 %, Florencio Varela 5 %, Avellaneda 5 %","Avellaneda – Lanús este (22 %), Berazategui (21 %), Microcentro y sur de CABA (12 %)",
+40,12,Adrogué – Burzaco,60280401,35,837456,0.475,"Almirante Brown 88 %, Florencio Varela 9 %, Lomas de Zamora 3 %","Lomas de Zamora (29 %), Quilmes (17 %), Longchamps – Glew (10 %)",
+40,13,Monte Grande,62600601,35,894164,0.583,"Esteban Echeverría 95 %, Almirante Brown 4 %","Lomas de Zamora (26 %), Ezeiza (21 %), Adrogué – Burzaco (11 %)",
+40,14,Guernica,60280801,12,195201,0.427,"Presidente Perón 66 %, Almirante Brown 34 %","Longchamps – Glew (37 %), Adrogué – Burzaco (13 %), Lomas de Zamora (10 %)",
+40,15,Longchamps – Glew,60281002,13,281458,0.458,Almirante Brown 97 %,"Adrogué – Burzaco (29 %), Guernica (27 %), Lomas de Zamora (12 %)",
+40,16,Florencio Varela,62740307,19,484916,0.429,"Florencio Varela 95 %, Almirante Brown 5 %","Quilmes (23 %), Berazategui (23 %), Florencio Varela sur (21 %)",
+40,17,Avellaneda – Lanús este,60350301,71,1527399,0.518,"Avellaneda 65 %, Lanús 33 %","Quilmes (23 %), Microcentro y sur de CABA (21 %), Lomas de Zamora (15 %)",
+40,18,Florencio Varela sur,60910102,18,311465,0.401,"Florencio Varela 84 %, Berazategui 16 %","Berazategui (32 %), Florencio Varela (31 %), Quilmes (14 %)",
+40,19,Berazategui,60910202,48,864507,0.547,"Berazategui 78 %, Florencio Varela 19 %","Quilmes (41 %), Florencio Varela (16 %), Florencio Varela sur (15 %)",
+40,20,Malvinas Argentinas,65150204,44,802975,0.47,"Malvinas Argentinas 88 %, José C. Paz 5 %, Escobar 4 %","Pacheco – El Talar (20 %), Pilar (15 %), José C. Paz (14 %)",
+40,21,Ingeniero Maschwitz – Benavídez,62520502,35,541031,0.5,"Escobar 55 %, Tigre 41 %, Pilar 4 %","Pacheco – El Talar (19 %), Belén de Escobar (17 %), Pilar (15 %)",
+40,22,Belén de Escobar,62520602,20,302714,0.616,Escobar 98 %,"Ingeniero Maschwitz – Benavídez (40 %), Pilar (20 %), Malvinas Argentinas (7 %)",
+40,23,Tristán Suárez – Spegazzini,62700502,15,231031,0.529,Ezeiza 100 %,"Ezeiza (41 %), Monte Grande (21 %), González Catán (7 %)",
+40,24,Ezeiza,62700104,16,362000,0.41,Ezeiza 94 %,"Monte Grande (36 %), Tristán Suárez – Spegazzini (21 %), San Justo (6 %)",
+40,25,Vicente López – San Isidro oeste,67560109,100,1587536,0.529,"Vicente López 53 %, San Isidro 39 %, San Martín 7 %","San Fernando – Tigre – San Isidro (19 %), Belgrano – Palermo (17 %), San Martín (15 %)",
+40,26,Tres de Febrero norte,68400405,17,324835,0.417,Tres de Febrero 100 %,"San Martín (38 %), Ramos Mejía – Caseros (19 %), Hurlingham (11 %)",
+40,27,Hurlingham,64080301,28,464487,0.546,"Hurlingham 89 %, Morón 8 %, Tres de Febrero 3 %","Castelar – Ituzaingó (15 %), Ramos Mejía – Caseros (14 %), San Miguel (13 %)",
+40,28,Castelar – Ituzaingó,65680302,32,703520,0.417,"Ituzaingó 55 %, Morón 42 %, Hurlingham 3 %","Merlo (27 %), Morón – Rafael Castillo (17 %), Ramos Mejía – Caseros (11 %)",
+40,29,Merlo,65391001,79,1515042,0.682,"Merlo 83 %, Ituzaingó 8 %, Moreno 7 %","Castelar – Ituzaingó (23 %), Morón – Rafael Castillo (14 %), Moreno oeste (12 %)",
+40,30,San Miguel oeste – Moreno norte,65600606,21,462404,0.453,"San Miguel 52 %, Moreno 48 %","San Miguel (28 %), Moreno este (13 %), José C. Paz (12 %)",
+40,31,José C. Paz,64120403,49,851993,0.596,"José C. Paz 77 %, Moreno 20 %","San Miguel (21 %), Malvinas Argentinas (18 %), Pilar (14 %)",
+40,32,Pilar,66380802,65,959017,0.688,Pilar 98 %,"Malvinas Argentinas (21 %), José C. Paz (16 %), Ingeniero Maschwitz – Benavídez (14 %)",
+40,33,San Miguel,67600104,31,652442,0.457,"San Miguel 90 %, Malvinas Argentinas 6 %, Hurlingham 4 %","José C. Paz (21 %), San Miguel oeste – Moreno norte (21 %), Malvinas Argentinas (17 %)",
+40,34,González Catán,64270114,47,893956,0.599,La Matanza 100 %,"Laferrere (37 %), San Justo (22 %), Merlo (7 %)",
+40,35,Laferrere,64270707,31,857935,0.495,La Matanza 100 %,"San Justo (32 %), González Catán (30 %), Morón – Rafael Castillo (10 %)",
+40,36,Morón – Rafael Castillo,65680104,30,934945,0.482,"Morón 52 %, La Matanza 46 %","San Justo (25 %), Castelar – Ituzaingó (14 %), Merlo (14 %)",
+40,37,Lanús oeste,64340201,29,623138,0.417,"Lanús 94 %, Lomas de Zamora 6 %","Avellaneda – Lanús este (27 %), Lomas de Zamora (26 %), Microcentro y sur de CABA (16 %)",
+40,38,Pacheco – El Talar,68050705,45,920617,0.507,"Tigre 85 %, Malvinas Argentinas 15 %","San Fernando – Tigre – San Isidro (21 %), Malvinas Argentinas (19 %), Vicente López – San Isidro oeste (13 %)",
+40,39,Moreno oeste,65600501,22,406441,0.486,Moreno 98 %,"Moreno este (31 %), Merlo (28 %), José C. Paz (7 %)",
+40,40,Moreno este,65600201,16,341035,0.409,Moreno 100 %,"Moreno oeste (32 %), San Miguel oeste – Moreno norte (16 %), Merlo (12 %)",
+40,41,San Fernando – Tigre – San Isidro,67490401,66,1086326,0.613,"San Fernando 41 %, San Isidro 33 %, Tigre 26 %","Vicente López – San Isidro oeste (34 %), Pacheco – El Talar (23 %), Ingeniero Maschwitz – Benavídez (9 %)",
+50,1,Ciudad de Buenos Aires,20010205,489,10751565,0.756,CABA 99 %,"San Justo – Ramos Mejía – Mataderos (26 %), Lanús – Avellaneda (14 %), Vicente López – San Isidro oeste (10 %)",0.89
+50,2,San Justo – Ramos Mejía – Mataderos,64271301,216,5600166,0.68,"La Matanza 61 %, CABA 20 %, Morón 12 %, Tres de Febrero 7 %","Ciudad de Buenos Aires (38 %), Laferrere – González Catán (18 %), Merlo – Morón – Ituzaingó (16 %)",0.79
+50,3,San Martín – Caseros,63710301,91,1726482,0.638,"San Martín 64 %, Tres de Febrero 32 %, Vicente López 3 %","Ciudad de Buenos Aires (32 %), Vicente López – San Isidro oeste (20 %), San Justo – Ramos Mejía – Mataderos (18 %)",0.93
+50,4,Lomas de Zamora – Adrogué,64901201,119,2968097,0.64,"Lomas de Zamora 54 %, Almirante Brown 35 %, Quilmes 3 %","Lanús – Avellaneda (23 %), Ciudad de Buenos Aires (20 %), Monte Grande (12 %)",0.51
+50,5,Quilmes,66581202,79,1659401,0.59,"Quilmes 85 %, Avellaneda 5 %, Florencio Varela 5 %, Berazategui 3 %","Lanús – Avellaneda (23 %), Berazategui (23 %), Lomas de Zamora – Adrogué (19 %)",0.67
+50,6,Monte Grande,62600601,29,754307,0.542,"Esteban Echeverría 95 %, Almirante Brown 4 %","Lomas de Zamora – Adrogué (37 %), Ezeiza (29 %), Ciudad de Buenos Aires (10 %)",1
+50,7,Longchamps – Guernica,60281002,25,476659,0.618,"Almirante Brown 71 %, Presidente Perón 29 %","Lomas de Zamora – Adrogué (48 %), Ciudad de Buenos Aires (18 %), Florencio Varela (9 %)",1
+50,8,Florencio Varela,62740307,36,779442,0.558,"Florencio Varela 91 %, Berazategui 6 %, Almirante Brown 3 %","Berazategui (35 %), Quilmes (22 %), Lomas de Zamora – Adrogué (17 %)",0.98
+50,9,Lanús – Avellaneda,64340702,108,2309865,0.594,"Lanús 52 %, Avellaneda 43 %, Lomas de Zamora 3 %","Ciudad de Buenos Aires (38 %), Lomas de Zamora – Adrogué (27 %), Quilmes (17 %)",0.99
+50,10,Berazategui,60910202,50,899801,0.558,"Berazategui 75 %, Florencio Varela 22 %","Quilmes (40 %), Florencio Varela (31 %), Ciudad de Buenos Aires (15 %)",0.73
+50,11,Malvinas Argentinas – Pacheco,65150314,89,1723592,0.589,"Malvinas Argentinas 50 %, Tigre 45 %","San Fernando – Tigre – San Isidro (16 %), San Miguel (13 %), Vicente López – San Isidro oeste (12 %)",0.95
+50,12,Ingeniero Maschwitz – Benavídez,62520502,35,541031,0.5,"Escobar 55 %, Tigre 41 %, Pilar 4 %","Malvinas Argentinas – Pacheco (31 %), Belén de Escobar (17 %), Pilar (15 %)",0.39
+50,13,Belén de Escobar,62520602,20,302714,0.616,Escobar 98 %,"Ingeniero Maschwitz – Benavídez (40 %), Pilar (20 %), Malvinas Argentinas – Pacheco (13 %)",1
+50,14,Ezeiza,62700104,37,732887,0.645,"Ezeiza 78 %, Esteban Echeverría 21 %","Monte Grande (39 %), Ciudad de Buenos Aires (15 %), San Justo – Ramos Mejía – Mataderos (14 %)",0.87
+50,15,Vicente López – San Isidro oeste,67560109,100,1587536,0.529,"Vicente López 53 %, San Isidro 39 %, San Martín 7 %","Ciudad de Buenos Aires (33 %), San Fernando – Tigre – San Isidro (19 %), San Martín – Caseros (17 %)",0.98
+50,16,Hurlingham,64080301,27,451860,0.543,"Hurlingham 89 %, Morón 8 %, Tres de Febrero 3 %","Merlo – Morón – Ituzaingó (21 %), San Martín – Caseros (19 %), San Miguel (18 %)",0.89
+50,17,Merlo – Morón – Ituzaingó,65391001,113,2428782,0.705,"Merlo 53 %, Morón 22 %, Ituzaingó 20 %, Moreno 4 %","San Justo – Ramos Mejía – Mataderos (39 %), Ciudad de Buenos Aires (17 %), Moreno (16 %)",0.85
+50,18,San Miguel,67600104,55,1138764,0.593,"San Miguel 73 %, Moreno 18 %, Malvinas Argentinas 3 %","José C. Paz (22 %), Malvinas Argentinas – Pacheco (20 %), Moreno (11 %)",0.97
+50,19,José C. Paz,64120403,46,796616,0.591,"José C. Paz 81 %, Moreno 17 %","San Miguel (31 %), Malvinas Argentinas – Pacheco (23 %), Pilar (14 %)",0.94
+50,20,Pilar,66380802,65,959017,0.688,Pilar 98 %,"Malvinas Argentinas – Pacheco (28 %), José C. Paz (15 %), Ingeniero Maschwitz – Benavídez (14 %)",0.96
+50,21,Laferrere – González Catán,64270707,74,1666333,0.695,La Matanza 100 %,"San Justo – Ramos Mejía – Mataderos (63 %), Ciudad de Buenos Aires (17 %), Merlo – Morón – Ituzaingó (9 %)",0.78
+50,22,Moreno,65600501,40,808188,0.635,Moreno 99 %,"Merlo – Morón – Ituzaingó (38 %), San Miguel (18 %), Ciudad de Buenos Aires (12 %)",1
+50,23,San Fernando – Tigre – San Isidro,67490401,66,1086326,0.613,"San Fernando 41 %, San Isidro 33 %, Tigre 26 %","Vicente López – San Isidro oeste (34 %), Malvinas Argentinas – Pacheco (26 %), Ciudad de Buenos Aires (15 %)",0.54
+60,1,Ciudad de Buenos Aires,20010205,489,10751565,0.756,CABA 99 %,"San Justo – Ramos Mejía – Mataderos (26 %), Lomas – Lanús – Avellaneda – Adrogué (22 %), Norte: Vicente López, San Isidro, Tigre y Malvinas (15 %)",
+60,2,San Justo – Ramos Mejía – Mataderos,64271301,218,5630694,0.68,"La Matanza 61 %, CABA 20 %, Morón 12 %, Tres de Febrero 7 %","Ciudad de Buenos Aires (38 %), Laferrere – González Catán (18 %), Merlo – Morón – Ituzaingó (15 %)",
+60,3,San Martín – Caseros,63710301,91,1726482,0.638,"San Martín 64 %, Tres de Febrero 32 %, Vicente López 3 %","Ciudad de Buenos Aires (32 %), Norte: Vicente López, San Isidro, Tigre y Malvinas (27 %), San Justo – Ramos Mejía – Mataderos (18 %)",
+60,4,Lomas – Lanús – Avellaneda – Adrogué,64901201,222,5126460,0.714,"Lomas de Zamora 33 %, Lanús 25 %, Almirante Brown 20 %, Avellaneda 19 %, Quilmes 3 %","Ciudad de Buenos Aires (38 %), Quilmes – Varela – Berazategui (27 %), Monte Grande – Ezeiza (12 %)",
+60,5,Quilmes – Varela – Berazategui,66581202,167,3408755,0.79,"Quilmes 42 %, Florencio Varela 30 %, Berazategui 23 %","Lomas – Lanús – Avellaneda – Adrogué (56 %), Ciudad de Buenos Aires (33 %), Longchamps – Guernica (3 %)",
+60,6,Monte Grande – Ezeiza,62600601,67,1538057,0.723,"Esteban Echeverría 60 %, Ezeiza 37 %","Lomas – Lanús – Avellaneda – Adrogué (43 %), San Justo – Ramos Mejía – Mataderos (19 %), Ciudad de Buenos Aires (18 %)",
+60,7,Longchamps – Guernica,60281002,25,476659,0.618,"Almirante Brown 71 %, Presidente Perón 29 %","Lomas – Lanús – Avellaneda – Adrogué (54 %), Ciudad de Buenos Aires (18 %), Monte Grande – Ezeiza (13 %)",
+60,8,"Norte: Vicente López, San Isidro, Tigre y Malvinas",65150314,263,4505134,0.749,"Tigre 28 %, San Isidro 22 %, Vicente López 19 %, Malvinas Argentinas 17 %, San Fernando 10 %","Ciudad de Buenos Aires (35 %), San Miguel – José C. Paz – Hurlingham (18 %), San Martín – Caseros (15 %)",
+60,9,Escobar,62520602,42,618404,0.668,"Escobar 91 %, Tigre 5 %, Pilar 4 %","Norte: Vicente López, San Isidro, Tigre y Malvinas (51 %), Pilar (28 %), Ciudad de Buenos Aires (10 %)",
+60,10,San Miguel – José C. Paz – Hurlingham,67600104,131,2497108,0.712,"San Miguel 33 %, José C. Paz 28 %, Hurlingham 17 %, Moreno 13 %, Malvinas Argentinas 4 %","Norte: Vicente López, San Isidro, Tigre y Malvinas (28 %), Ciudad de Buenos Aires (15 %), Merlo – Morón – Ituzaingó (13 %)",
+60,11,Merlo – Morón – Ituzaingó,65391001,113,2428782,0.705,"Merlo 53 %, Morón 22 %, Ituzaingó 20 %, Moreno 4 %","San Justo – Ramos Mejía – Mataderos (39 %), Ciudad de Buenos Aires (17 %), Moreno (16 %)",
+60,12,Pilar,66380802,66,959993,0.688,Pilar 98 %,"Norte: Vicente López, San Isidro, Tigre y Malvinas (34 %), San Miguel – José C. Paz – Hurlingham (25 %), Escobar (20 %)",
+60,13,Laferrere – González Catán,64270707,74,1666333,0.695,La Matanza 100 %,"San Justo – Ramos Mejía – Mataderos (63 %), Ciudad de Buenos Aires (17 %), Merlo – Morón – Ituzaingó (9 %)",
+60,14,Moreno,65600501,41,815006,0.637,Moreno 99 %,"Merlo – Morón – Ituzaingó (38 %), San Miguel – José C. Paz – Hurlingham (27 %), Ciudad de Buenos Aires (12 %)",

@@ -1,0 +1,8 @@
+# Datos crudos (1,3 GB): se bajan con R/01_descarga.R
+data/raw/*
+!data/raw/.gitkeep
+data/interim/
+.Rhistory
+.RData
+.Rproj.user/
+*_files/

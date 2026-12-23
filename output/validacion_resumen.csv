@@ -1,0 +1,10 @@
+medida,valor
+"Viajes diarios, matriz movil",42149431.3470003
+"Viajes diarios, ENMODO (misma area)",27208285
+Correlacion de flujos entre partidos distintos (Pearson),0.971361265670968
+"Idem, por orden (Spearman)",0.881273513412323
+"Idem, sin CABA (Pearson)",0.963553346269601
+"Viajes dentro del mismo partido, matriz movil",0.626373300357212
+"Viajes dentro del mismo partido, ENMODO",0.740822620756876
+"Viajes de menos de 1 km, matriz movil",0.113588583807567
+"Viajes de menos de 1 km, ENMODO",0.290277081781075
