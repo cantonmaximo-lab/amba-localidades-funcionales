@@ -1,13 +1,15 @@
 # 01_descarga.R: baja los datos crudos de BA Data y chequea su tamano.
-# La matriz pesa 1,3 GB y el servidor es lento (puede tardar 45 minutos).
+# Son 3,2 GB y el servidor es lento: puede tardar un par de horas.
 source("R/00_config.R")
 options(timeout = 4 * 3600)
 base <- "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/"
 archivos <- data.table(
   ruta = c("viajes-amba-pandemia/avg_lab_octnov_2019.csv",
            "viajes-amba-pandemia/zonificacion.rar",
-           "encuesta-movilidad-domiciliaria/Viajes_ENMODO18.xlsx"),
-  bytes = c(1261265949, 6226248, 8806903))
+           "encuesta-movilidad-domiciliaria/Viajes_ENMODO18.xlsx",
+           "viajes-etapas-transporte-publico/viajes_BAdata_20191023.csv",
+           "viajes-etapas-transporte-publico/viajes_BAdata_20241016.csv"),
+  bytes = c(1261265949, 6226248, 8806903, 1010111391, 895149697))
 for (i in seq_len(nrow(archivos))) {
   destino <- file.path(DIR_RAW, basename(archivos$ruta[i]))
   if (!file.exists(destino)) download.file(paste0(base, archivos$ruta[i]), destino, mode = "wb")

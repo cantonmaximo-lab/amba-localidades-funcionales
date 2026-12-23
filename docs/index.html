@@ -1,29 +1,88 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Localidades funcionales del AMBA</title>
+<meta name="description" content="Un mapa del Área Metropolitana de Buenos Aires con localidades definidas por los traslados diarios y no por los límites municipales.">
+<meta property="og:title" content="Localidades funcionales del AMBA">
+<meta property="og:description" content="¿Cómo sería el mapa del AMBA si las localidades se definieran por los traslados diarios?">
 <style>
  body { font: 17px/1.6 Georgia, serif; color: #222; margin: 0; }
  main { max-width: 760px; margin: 0 auto; padding: 24px 18px; }
  h1 { font: 700 30px/1.2 system-ui, sans-serif; margin: 12px 0 6px; } h2 { font: 700 21px/1.3 system-ui, sans-serif; margin-top: 30px; }
- .meta { font: 14px/1.5 system-ui, sans-serif; color: #666; } a { color: #005a8d; }
+ .meta { font: 14px/1.5 system-ui, sans-serif; color: #595959; } a { color: #005a8d; }
  .ancho { max-width: 1100px; margin: 0 auto; padding: 0 18px; }
- iframe { width: 100%; height: 78vh; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+ iframe { width: 100%; height: 78vh; min-height: 440px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+ details { margin: 12px 0; } summary { font: 600 16px/1.4 system-ui, sans-serif; color: #005a8d; cursor: pointer; padding: 10px 0; }
+ .tabla { overflow-x: auto; } table { border-collapse: collapse; font: 14px/1.4 system-ui, sans-serif; width: 100%; min-width: 560px; }
+ th, td { text-align: left; vertical-align: top; padding: 7px 8px; border-bottom: 1px solid #ddd; }
+ td:nth-child(2), td:nth-child(3), th:nth-child(2), th:nth-child(3) { text-align: right; } caption { text-align: left; padding: 10px 8px 4px; }
 </style></head><body>
 <main>
 <p class="meta">Proyecto de portfolio · datos públicos · R + Leaflet</p>
 <h1>Localidades funcionales del AMBA</h1>
-<p>¿Cómo sería el mapa del Área Metropolitana de Buenos Aires si las localidades se definieran por los traslados diarios y no por los límites municipales? Acá, una localidad es un conjunto de zonas vecinas donde la mayoría de los viajes empieza y termina adentro.</p>
+<p>¿Cómo sería el mapa del Área Metropolitana de Buenos Aires si las localidades se definieran por los traslados diarios y no por los límites municipales? Acá, una localidad es un conjunto de zonas vecinas donde al menos la mitad de los viajes empieza y termina adentro.</p>
 </main>
-<div class="ancho"><iframe src="mapa.html" title="Mapa interactivo de localidades funcionales"></iframe>
-<p class="meta">Tocá una localidad para ver su ficha. La línea punteada marca los límites de partidos y de la Ciudad. <a href="mapa.html">Abrir el mapa en pantalla completa</a>.</p></div>
+<div class="ancho"><iframe src="mapa.html?v=0357324a" title="Mapa interactivo de localidades funcionales"></iframe>
+<p class="meta">Tocá una localidad para ver su ficha. La línea punteada marca los límites de partidos y de la Ciudad. En "Capas" podés cambiar el criterio o ver solo el transporte público. En el celular, el mapa se mueve con un dedo si lo <a href="mapa.html?v=0357324a">abrís en pantalla completa</a>.</p></div>
 <main>
-<h2>Lo que muestran los viajes</h2>
-<p><b>Salen 23 localidades.</b> En promedio, el 66 % de los viajes queda adentro. Con un criterio más laxo o más exigente cambian de tamaño: se puede probar en el mapa.</p>
+<h2>Con todos los viajes</h2>
+<p><b>Salen 23 localidades.</b> En conjunto, el 66 % de los viajes queda adentro de alguna. El número depende del criterio: con 40 % de viajes internos son 41 y con 60 % son 14.</p>
 <p><b>La General Paz no separa a todos.</b> Mataderos, Liniers y Villa Lugano quedan en la misma localidad que San Justo y Ramos Mejía, no con el resto de la Ciudad.</p>
 <p><b>La Matanza se divide en dos:</b> San Justo y alrededores por un lado, Laferrere y González Catán por el otro.</p>
 <p><b>10 de las 28 jurisdicciones están repartidas</b> entre localidades, sin que ninguna reúna el 80 % de sus viajes. Las más divididas son Escobar, Morón, Tres de Febrero y Tigre.</p>
-<h2>Hasta dónde llega</h2>
-<p>Los datos son una estimación de viajes a partir de celulares en días laborables de octubre y noviembre de 2019. Coinciden bien con la encuesta de movilidad de 2018 en los flujos entre partidos (r = 0,97), pero cuentan pocos viajes de menos de 1 km. No cubren La Plata, Luján ni General Rodríguez, entre otros.</p>
-<p>Algunos bordes son más firmes que otros: la capa "Bordes difusos" marca las zonas que cambian de grupo cuando los datos se alteran un poco. Y función no es identidad: el mapa muestra por dónde se mueve la gente, no a qué lugar siente que pertenece.</p>
+<h2>Solo con SUBE, otra lectura</h2>
+<p>El mismo método, aplicado a los viajes en colectivo, tren y subte de un día hábil de octubre de 2024, da <b>20 localidades</b>. Se parecen más a los partidos que las del primer mapa.</p>
+<p><b>La Ciudad y La Matanza aparecen casi enteras.</b> Cada una reúne en una sola localidad más del 95 % de sus viajes en transporte público, y Mataderos queda con la Ciudad.</p>
+<p><b>Otras se juntan:</b> Vicente López, San Isidro y San Fernando forman una sola, y también Moreno, Ituzaingó y Hurlingham.</p>
+<p>No es una versión mejor ni peor: contesta otra pregunta. SUBE muestra qué lugares conecta el transporte público. Deja afuera los viajes a pie, en bici y en auto, que son más de la mitad, y toma como origen y destino la parada, no la casa ni el trabajo. Con los datos de octubre de 2019 el resultado es muy parecido, así que la diferencia entre los dos mapas no parece venir del paso del tiempo.</p>
+<details><summary>Ver las localidades en una tabla</summary>
+<div class="tabla"><table><caption class="meta">Todos los viajes, 2019 (criterio del 50 %)</caption><thead><tr><th>Localidad</th><th>Miles de viajes por día</th><th>Quedan adentro</th><th>Abarca</th></tr></thead><tbody id="t50"><tr><td>Ciudad de Buenos Aires</td><td>10.752</td><td>76&nbsp;%</td><td>CABA 99&nbsp;%</td></tr>
+<tr><td>San Justo – Ramos Mejía – Mataderos</td><td>5.600</td><td>68&nbsp;%</td><td>La Matanza 61&nbsp;%, CABA 20&nbsp;%, Morón 12&nbsp;%, Tres de Febrero 7&nbsp;%</td></tr>
+<tr><td>Lomas de Zamora – Adrogué</td><td>2.968</td><td>64&nbsp;%</td><td>Lomas de Zamora 54&nbsp;%, Almirante Brown 35&nbsp;%, Quilmes 3&nbsp;%</td></tr>
+<tr><td>Merlo – Morón – Ituzaingó</td><td>2.429</td><td>70&nbsp;%</td><td>Merlo 53&nbsp;%, Morón 22&nbsp;%, Ituzaingó 20&nbsp;%, Moreno 4&nbsp;%</td></tr>
+<tr><td>Lanús – Avellaneda</td><td>2.310</td><td>59&nbsp;%</td><td>Lanús 52&nbsp;%, Avellaneda 43&nbsp;%, Lomas de Zamora 3&nbsp;%</td></tr>
+<tr><td>San Martín – Caseros</td><td>1.726</td><td>64&nbsp;%</td><td>San Martín 64&nbsp;%, Tres de Febrero 32&nbsp;%, Vicente López 3&nbsp;%</td></tr>
+<tr><td>Malvinas Argentinas – Pacheco</td><td>1.724</td><td>59&nbsp;%</td><td>Malvinas Argentinas 50&nbsp;%, Tigre 45&nbsp;%</td></tr>
+<tr><td>Laferrere – González Catán</td><td>1.666</td><td>70&nbsp;%</td><td>La Matanza 100&nbsp;%</td></tr>
+<tr><td>Quilmes</td><td>1.659</td><td>59&nbsp;%</td><td>Quilmes 85&nbsp;%, Avellaneda 5&nbsp;%, Florencio Varela 5&nbsp;%, Berazategui 3&nbsp;%</td></tr>
+<tr><td>Vicente López – San Isidro oeste</td><td>1.588</td><td>53&nbsp;%</td><td>Vicente López 53&nbsp;%, San Isidro 39&nbsp;%, San Martín 7&nbsp;%</td></tr>
+<tr><td>San Miguel</td><td>1.139</td><td>59&nbsp;%</td><td>San Miguel 73&nbsp;%, Moreno 18&nbsp;%, Malvinas Argentinas 3&nbsp;%</td></tr>
+<tr><td>San Fernando – Tigre – San Isidro</td><td>1.086</td><td>61&nbsp;%</td><td>San Fernando 41&nbsp;%, San Isidro 33&nbsp;%, Tigre 26&nbsp;%</td></tr>
+<tr><td>Pilar</td><td>959</td><td>69&nbsp;%</td><td>Pilar 98&nbsp;%</td></tr>
+<tr><td>Berazategui</td><td>900</td><td>56&nbsp;%</td><td>Berazategui 75&nbsp;%, Florencio Varela 22&nbsp;%</td></tr>
+<tr><td>Moreno</td><td>808</td><td>64&nbsp;%</td><td>Moreno 99&nbsp;%</td></tr>
+<tr><td>José C. Paz</td><td>797</td><td>59&nbsp;%</td><td>José C. Paz 81&nbsp;%, Moreno 17&nbsp;%</td></tr>
+<tr><td>Florencio Varela</td><td>779</td><td>56&nbsp;%</td><td>Florencio Varela 91&nbsp;%, Berazategui 6&nbsp;%, Almirante Brown 3&nbsp;%</td></tr>
+<tr><td>Monte Grande</td><td>754</td><td>54&nbsp;%</td><td>Esteban Echeverría 95&nbsp;%, Almirante Brown 4&nbsp;%</td></tr>
+<tr><td>Ezeiza</td><td>733</td><td>64&nbsp;%</td><td>Ezeiza 78&nbsp;%, Esteban Echeverría 21&nbsp;%</td></tr>
+<tr><td>Ingeniero Maschwitz – Benavídez</td><td>541</td><td>50&nbsp;%</td><td>Escobar 55&nbsp;%, Tigre 41&nbsp;%, Pilar 4&nbsp;%</td></tr>
+<tr><td>Longchamps – Guernica</td><td>477</td><td>62&nbsp;%</td><td>Almirante Brown 71&nbsp;%, Presidente Perón 29&nbsp;%</td></tr>
+<tr><td>Hurlingham</td><td>452</td><td>54&nbsp;%</td><td>Hurlingham 89&nbsp;%, Morón 8&nbsp;%, Tres de Febrero 3&nbsp;%</td></tr>
+<tr><td>Belén de Escobar</td><td>303</td><td>62&nbsp;%</td><td>Escobar 98&nbsp;%</td></tr></tbody></table>
+<table><caption class="meta">Solo transporte público, SUBE, octubre de 2024</caption><thead><tr><th>Localidad</th><th>Miles de viajes por día</th><th>Quedan adentro</th><th>Abarca</th></tr></thead><tbody id="tsube24"><tr><td>Ciudad de Buenos Aires</td><td>2.795</td><td>73&nbsp;%</td><td>CABA 97&nbsp;%</td></tr>
+<tr><td>La Matanza – Morón</td><td>686</td><td>74&nbsp;%</td><td>La Matanza 83&nbsp;%, Morón 11&nbsp;%, Merlo 4&nbsp;%</td></tr>
+<tr><td>Quilmes – Avellaneda</td><td>576</td><td>60&nbsp;%</td><td>Quilmes 47&nbsp;%, Avellaneda 35&nbsp;%, Lanús 16&nbsp;%</td></tr>
+<tr><td>Lomas de Zamora – Lanús</td><td>473</td><td>56&nbsp;%</td><td>Lomas de Zamora 60&nbsp;%, Lanús 31&nbsp;%, Esteban Echeverría 5&nbsp;%</td></tr>
+<tr><td>Moreno – Ituzaingó – Hurlingham</td><td>472</td><td>65&nbsp;%</td><td>Moreno 51&nbsp;%, Hurlingham 16&nbsp;%, Morón 14&nbsp;%, Ituzaingó 10&nbsp;%, Merlo 5&nbsp;%, La Matanza 3&nbsp;%</td></tr>
+<tr><td>San Miguel – Malvinas Argentinas</td><td>392</td><td>64&nbsp;%</td><td>San Miguel 42&nbsp;%, Malvinas Argentinas 38&nbsp;%, José C. Paz 17&nbsp;%</td></tr>
+<tr><td>San Isidro – Vicente López – San Fernando</td><td>386</td><td>53&nbsp;%</td><td>San Isidro 44&nbsp;%, Vicente López 36&nbsp;%, San Fernando 18&nbsp;%</td></tr>
+<tr><td>Adrogué – Temperley</td><td>306</td><td>60&nbsp;%</td><td>Almirante Brown 68&nbsp;%, Lomas de Zamora 28&nbsp;%, Lanús 4&nbsp;%</td></tr>
+<tr><td>San Martín – Caseros</td><td>296</td><td>60&nbsp;%</td><td>San Martín 64&nbsp;%, Tres de Febrero 32&nbsp;%</td></tr>
+<tr><td>Merlo</td><td>212</td><td>65&nbsp;%</td><td>Merlo 91&nbsp;%, Morón 6&nbsp;%</td></tr>
+<tr><td>Tigre – Pacheco</td><td>203</td><td>58&nbsp;%</td><td>Tigre 95&nbsp;%, San Fernando 5&nbsp;%</td></tr>
+<tr><td>Florencio Varela</td><td>171</td><td>63&nbsp;%</td><td>Florencio Varela 99&nbsp;%</td></tr>
+<tr><td>Pilar</td><td>157</td><td>69&nbsp;%</td><td>Pilar 96&nbsp;%</td></tr>
+<tr><td>Berazategui</td><td>147</td><td>56&nbsp;%</td><td>Berazategui 72&nbsp;%, Quilmes 25&nbsp;%</td></tr>
+<tr><td>Monte Grande</td><td>138</td><td>63&nbsp;%</td><td>Esteban Echeverría 96&nbsp;%, Ezeiza 3&nbsp;%</td></tr>
+<tr><td>José C. Paz</td><td>92</td><td>51&nbsp;%</td><td>José C. Paz 84&nbsp;%, Moreno 16&nbsp;%</td></tr>
+<tr><td>Escobar</td><td>91</td><td>59&nbsp;%</td><td>Escobar 92&nbsp;%, Pilar 8&nbsp;%</td></tr>
+<tr><td>Longchamps</td><td>72</td><td>54&nbsp;%</td><td>Almirante Brown 94&nbsp;%, Presidente Perón 6&nbsp;%</td></tr>
+<tr><td>Ezeiza</td><td>65</td><td>59&nbsp;%</td><td>Ezeiza 100&nbsp;%</td></tr>
+<tr><td>Guernica – Glew</td><td>50</td><td>66&nbsp;%</td><td>Presidente Perón 68&nbsp;%, Almirante Brown 32&nbsp;%</td></tr></tbody></table></div></details>
+<h2>Cuánto se puede confiar</h2>
+<p><b>Lo confirma una fuente independiente.</b> En la encuesta de movilidad de 2018, que no se usó para dibujar el mapa, las 23 localidades también retienen más de la mitad de sus viajes. En tres de ellas el margen de error no permite asegurarlo.</p>
+<p><b>Los partidos no salen perdiendo.</b> En esa encuesta retienen el 76 % de los viajes, contra 74 % de estas localidades. El mapa propone otro recorte posible, no uno que retenga más.</p>
+<p><b>El número 23 no es firme.</b> Los celulares cuentan pocos viajes de menos de 1 km. Si se corrige ese faltante con la encuesta, salen 33 localidades más chicas. La división de La Matanza y la unión de Mataderos con San Justo se mantienen.</p>
+<p><b>Algunos hallazgos son más sólidos que otros.</b> Al repetir el cálculo 40 veces con los datos alterados al azar, La Matanza se divide en 38 y Mataderos se une con San Justo en 32. Las jurisdicciones repartidas van de 7 a 13. La capa "Bordes difusos" muestra qué zonas cambian de grupo.</p>
+<p>Los datos son una estimación a partir de celulares en días laborables de octubre y noviembre de 2019. No cubren La Plata, Luján ni General Rodríguez, entre otros. Y función no es identidad: el mapa muestra por dónde se mueve la gente, no a qué lugar siente que pertenece.</p>
 <p class="meta">Método, chequeos, datos y código en el <a href="https://github.com/cantonmaximo-lab/amba-localidades-funcionales">repositorio</a>.</p>
 </main></body></html>

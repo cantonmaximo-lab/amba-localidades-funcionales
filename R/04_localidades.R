@@ -31,7 +31,7 @@ juntos <- parallel::mclapply(semillas, function(s) {
   set.seed(s)
   R <- M * exp(matrix(rnorm(length(M), -0.02, 0.2), nrow(M)))
   g <- agrupar(R, UMBRAL_BASE)
-  list(n = max(g), junto = g == g[cb[base]], ari = compare(g, base, "adjusted.rand"))
+  list(n = max(g), g = g, junto = g == g[cb[base]], ari = compare(g, base, "adjusted.rand"))
 }, mc.cores = max(1, parallel::detectCores() - 1))
 chequear(all(sapply(juntos, is.list)), "terminaron todas las corridas")
 estab <- rowMeans(sapply(juntos, `[[`, "junto"))
@@ -41,15 +41,21 @@ n_corridas <- sapply(juntos, `[[`, "n")
 partidos <- as.integer(factor(z$partido))
 S <- M + t(M)
 g_red <- graph_from_adjacency_matrix(S, "undirected", weighted = TRUE, diag = TRUE)
-set.seed(1)
-leiden <- as.integer(membership(cluster_leiden(g_red, objective_function = "modularity", resolution = 1, n_iterations = 20)))
+# Leiden no exige contiguidad ni autocontencion. Se corre con varias resoluciones
+# porque la cantidad de grupos depende de ese parametro.
+leiden <- function(res) {
+  set.seed(1)
+  as.integer(membership(cluster_leiden(g_red, objective_function = "modularity", resolution = res, n_iterations = 20)))
+}
 sub <- function(X) { X <- X[rownames(M), colnames(M)]; X + 1e-9 }
 alt <- list("Partidos y CABA" = partidos,
             "Solo viajes al trabajo" = agrupar(sub(red$trabajo), UMBRAL_BASE, MIN_VIAJES / 6),
             "Solo transporte publico" = agrupar(sub(red$publico), UMBRAL_BASE, MIN_VIAJES / 4),
             "Minimo de 50 mil viajes" = agrupar(M, UMBRAL_BASE, 5e4),
             "Minimo de 200 mil viajes" = agrupar(M, UMBRAL_BASE, 2e5),
-            "Comunidades (Leiden)" = leiden)
+            "Comunidades (Leiden), resolucion 1" = leiden(1),
+            "Comunidades (Leiden), resolucion 2" = leiden(2),
+            "Comunidades (Leiden), resolucion 3" = leiden(3))
 contraste <- rbindlist(lapply(names(alt), function(n) data.table(
   recorte = n, grupos = length(unique(alt[[n]])), parecido_ari = compare(alt[[n]], base, "adjusted.rand"),
   viajes_internos = interno(alt[[n]]))))
@@ -63,4 +69,5 @@ cat("zonas con estabilidad < 0,8:", sum(estab < .8), "| viajes:", sum(rowSums(M)
 fwrite(contraste, file.path(DIR_OUT, "contraste.csv"))
 
 z <- cbind(z, G); z$estab <- estab; z$viajes <- rowSums(M)
-saveRDS(list(z = z, centros = lapply(as.data.frame(G), centro), alt = alt), file.path(DIR_INT, "localidades.rds"))
+saveRDS(list(z = z, centros = lapply(as.data.frame(G), centro), alt = alt,
+             corridas = sapply(juntos, `[[`, "g")), file.path(DIR_INT, "localidades.rds"))

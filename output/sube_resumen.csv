@@ -1,0 +1,13 @@
+medida,valor
+"Localidades, SUBE 2019",17
+"Localidades, SUBE 2024",20
+"Viajes internos, SUBE 2019",0.681715096870511
+"Viajes internos, SUBE 2024",0.663428101808719
+Parecido (ARI) SUBE 2019 con SUBE 2024,0.87006477041129
+Parecido SUBE 2019 con el mapa principal,0.680985304760975
+Parecido SUBE 2024 con el mapa principal,0.712187530447114
+Parecido SUBE 2024 con partidos y CABA,0.832159492702428
+Parecido SUBE 2019 con si mismo mas ruido (mediana),0.879494788976975
+"Localidades SUBE 2019 con ruido, minimo",16
+"Idem, maximo",20
+Viajes SUBE 2024 internos en las localidades del mapa principal,0.589401573363753

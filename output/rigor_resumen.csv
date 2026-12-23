@@ -1,0 +1,27 @@
+medida,valor
+Encuesta: viajes usados,39223
+Encuesta: viajes internos en las localidades,0.739
+  desde,0.731
+  hasta,0.747
+Encuesta: viajes internos en partidos y CABA,0.755
+  desde,0.746
+  hasta,0.763
+Encuesta: localidades con mas de 50 % adentro,23
+Encuesta: localidades con intervalo entero sobre 50 %,20
+Correlacion autocontencion celulares y encuesta,0.533
+Partidos con menos de 50 % adentro (celulares),10
+Partidos con menos de 50 % adentro (encuesta),2
+Localidades con viajes cortos corregidos,33
+Parecido (ARI) con viajes cortos corregidos,0.449
+Corridas con ruido: San Justo reune mas de 5 % de los viajes de CABA,0.8
+Corridas con ruido: La Matanza partida,0.95
+"Corridas con ruido: jurisdicciones divididas, minimo",7
+  mediana,9
+  maximo,13
+"Azar: viajes internos, mediana",0.545
+"Azar: viajes internos, percentil 95",0.567
+"Azar: modularidad, mediana",0.487
+"Azar: modularidad, maximo",0.513
+"Azar: encuesta, viajes internos, mediana",0.601
+"Azar: encuesta, percentil 95",0.629
+Azar: recortes donde todos llegan a 50 %,0

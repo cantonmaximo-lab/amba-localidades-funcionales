@@ -1,0 +1,15 @@
+variante,grupos,parecido_ari,viajes_internos,modularidad,internos_encuesta,caba_con_san_justo,matanza_partida,divididas_70,divididas_80,divididas_90
+Mapa principal (50 %),23,1,0.662,0.556,0.739,0.098,1,8,10,14
+Criterio 40 %,41,0.472,0.515,0.479,0.589,0.026,1,13,14,20
+Criterio 60 %,14,0.859,0.724,0.596,0.779,0.098,1,5,5,8
+Viajes cortos corregidos,33,0.449,0.55,0.506,0.611,0.08,1,8,13,18
+SUBE 2019,17,0.681,0.676,0.546,0.769,0.008,0,4,8,11
+SUBE 2024,20,0.712,0.659,0.531,0.763,0.008,0,4,8,11
+Solo viajes al trabajo,18,0.834,0.68,0.565,0.751,0.074,1,3,9,14
+Solo transporte publico,19,0.793,0.661,0.556,0.728,0.109,1,6,11,17
+Minimo de 50 mil viajes,24,0.715,0.62,0.547,0.679,0.092,1,5,11,13
+Minimo de 200 mil viajes,23,1,0.662,0.556,0.739,0.098,1,8,10,14
+"Comunidades (Leiden), resolucion 1",8,0.696,0.764,0.614,0.802,0.095,0,0,3,7
+"Comunidades (Leiden), resolucion 2",17,0.464,0.637,0.572,0.676,0,0,1,4,10
+"Comunidades (Leiden), resolucion 3",26,0.449,0.589,0.543,0.621,0,1,5,8,14
+Partidos y CABA,28,0.761,0.626,0.518,0.755,,,,,
